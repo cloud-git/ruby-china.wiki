@@ -1,17 +1,15 @@
 欢迎来到 ruby-china wiki
 
-## Ruby China 知识库
-
-### 规则
+## 知识库规则
 
 - 写别人需要的内容
 - 考虑别人如何理解
 - 语言简练、中立、客观
 - 引用内容标明出处
 
-### 论坛版规
+### [RubyChina](http://ruby-china.org) 论坛版规
 
-在 RubyChina 论坛，下列四种话题不允许讨论
+在 [RubyChina](http://ruby-china.org) 论坛，下列四种话题不允许讨论
 
 - 政治
 - 宗教
