@@ -91,6 +91,22 @@ $ sudo apt-get update
 $ sudo apt-get install nginx-extras passenger
 ```
 
+现在修改 nginx 配置，编辑 `/etc/nginx/nginx.conf`，找到这两行注释：
+
+```conf
+# passenger_root /usr/lib/ruby/vendor_ruby/phusion_passenger/locations.ini;
+# passenger_ruby /usr/bin/ruby;
+```
+
+将它修改为：
+
+```conf
+passenger_root /usr/lib/ruby/vendor_ruby/phusion_passenger/locations.ini;
+passenger_ruby /home/deploy/.rvm/wrappers/default/ruby;
+```
+
+这会打开 Passenger 支持，并且指定使用之前用 rvm 安装的 ruby 版本。
+
 ## 上传文件
 
 用你喜欢的方法把项目上传到服务器上，例如 git（推荐）或 rsync，假设你使用 git，并且使用 github 的公开源。
