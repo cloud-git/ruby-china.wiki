@@ -154,7 +154,6 @@ server {
     listen 80 default;
     server_name example.com; # 这里填写你真实域名
     root /var/www/example.com/current/public;
-    passenger_ruby /home/deploy/.rvm/wrappers/ruby-2.1.1/ruby;
     passenger_enabled on;
 }
 ```
