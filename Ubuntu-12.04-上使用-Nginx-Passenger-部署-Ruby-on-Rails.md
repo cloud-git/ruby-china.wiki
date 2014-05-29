@@ -139,9 +139,15 @@ $ sudo apt-get install postgresql libpq-dev
 /var/www/example.com/current $ RAILS_ENV=production rake db:create db:migrate
 ```
 
-## 添加站点配置
+## 修改 Nginx 配置
 
-新建 nginx server 配置：
+删除原有的默认网站配置：
+
+```
+$ rm /etc/nginx/sites-enabled/default
+```
+
+新建网站配置：
 
 ```
 $ touch /etc/nginx/sites-enabled/example.com.conf
