@@ -78,10 +78,10 @@ $ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 561F9B9CAC40B2F7
 sudo apt-get install apt-transport-https ca-certificates
 ```
 
-添加 apt 源（对应 Ubuntu 12.04 LTS）：
+添加 apt 源（对应 Ubuntu 14.04 LTS）：
 
 ```
-$ sudo echo "deb https://oss-binaries.phusionpassenger.com/apt/passenger precise main" > /etc/apt/sources.list.d/passenger.list
+$ sudo echo "deb https://oss-binaries.phusionpassenger.com/apt/passenger trusty main" > /etc/apt/sources.list.d/passenger.list
 $ sudo apt-get update
 ```
 
