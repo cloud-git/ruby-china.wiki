@@ -30,7 +30,7 @@
 
 ## Rails 部署
 
-- [[Ubuntu 12.04 上使用 Nginx Passenger 部署 Ruby on Rails]]
+- [[Ubuntu 14.04 上使用 Nginx Passenger 部署 Ruby on Rails]]
 - [[Capistrano]]
 - [[Mina]]
 - [[Docker]]
