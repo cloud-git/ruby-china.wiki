@@ -139,6 +139,11 @@ $ sudo apt-get install postgresql libpq-dev
 /var/www/example.com/current $ RAILS_ENV=production rake db:create db:migrate
 ```
 
+执行 assets precompile:
+
+```
+/var/www/example.com/current $ rake assets: precompile
+```
 ## 修改 Nginx 配置
 
 删除原有的默认网站配置：
