@@ -142,7 +142,7 @@ $ sudo apt-get install postgresql libpq-dev
 执行 assets precompile:
 
 ```
-/var/www/example.com/current $ rake assets: precompile
+/var/www/example.com/current $ rake assets:precompile
 ```
 ## 修改 Nginx 配置
 
