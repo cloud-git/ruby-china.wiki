@@ -1,6 +1,6 @@
 本教程将会涉及以下工具：
 
-- Ubuntu 12.04 LTS
+- Ubuntu 14.04 LTS
 - [[RVM]]
 - Ruby 2.1.1
 - Rails 4.0.3
