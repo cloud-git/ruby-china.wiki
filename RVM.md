@@ -32,16 +32,16 @@ $ \curl -sSL https://get.rvm.io | bash
 $ rvm list known
 ```
 
-安装 MRI 2.1.1 版本的 Ruby：
+安装 MRI 2.1.2 版本的 Ruby：
 
 ```
-$ rvm install 2.1.1
+$ rvm install 2.1.2
 ```
 
-将 MRI 2.1.1 设置为默认：
+将 MRI 2.1.2 设置为默认：
 
 ```
-$ rvm use --default 2.1.1
+$ rvm use --default 2.1.2
 ```
 
 使用系统预装的 Ruby：
