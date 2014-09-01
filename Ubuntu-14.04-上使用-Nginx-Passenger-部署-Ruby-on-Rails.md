@@ -2,7 +2,7 @@
 
 - Ubuntu 14.04 LTS
 - [[RVM]]
-- Ruby 2.1.1
+- Ruby 2.1.2
 - Rails 4.0.3
 - Passenger 4.0+
 - Nginx（由 Passenger 编译）
@@ -48,10 +48,10 @@ $ sudo apt-get install curl
 $ \curl -sSL https://get.rvm.io | bash
 ```
 
-RVM 安装完毕后，重新登陆 SSH，让 RVM 配置生效。然后安装 Ruby 2.1.1：
+RVM 安装完毕后，重新登陆 SSH，让 RVM 配置生效。然后安装 Ruby 2.1.2：
 
 ```
-$ rvm use --install --default 2.1.1
+$ rvm use --install --default 2.1.2
 ```
 
 Ruby 安装过程会请求 `apt-get update` 的权限，并自动安装系统依赖。安装完毕后，确认目前的 Ruby 版本：
@@ -60,7 +60,7 @@ Ruby 安装过程会请求 `apt-get update` 的权限，并自动安装系统依
 $ ruby -v
 ```
 
-应该看到 `ruby 2.1.1` 字样。
+应该看到 `ruby 2.1.2` 字样。
 
 ## 安装 Passenger
 
