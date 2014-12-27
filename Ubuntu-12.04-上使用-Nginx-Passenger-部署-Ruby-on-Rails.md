@@ -52,7 +52,6 @@ RVM 安装完毕后，重新登陆 SSH，让 RVM 配置生效。然后安装 Rub
 
 ```
 $ rvm use --install --default 2.1.2
-```
 $ rvm use 2.1.2@your_gemset --create --default
 ```
 Ruby 安装过程会请求 `apt-get update` 的权限，并自动安装系统依赖。安装完毕后，确认目前的 Ruby 版本：
