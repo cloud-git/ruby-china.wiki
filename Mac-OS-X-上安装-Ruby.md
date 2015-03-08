@@ -19,7 +19,7 @@ ruby 2.0.0p247 (2013-06-27 revision 41674) [universal.x86_64-darwin13]
 在命令行下，执行以下命令即可完成 homebrew 的安装（安装过程中将提示输入当前用户的密码）：
 
 ``` bash
-~~ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"~~
+`~~ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"~~`
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
