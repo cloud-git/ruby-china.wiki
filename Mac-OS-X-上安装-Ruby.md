@@ -1,6 +1,6 @@
 默认情况下，Mac OS X 系统已经安装好 Ruby（最新的 Mavericks 随机的 Ruby 版本为 `2.0.0p247`），安装在 `/System/Library/Frameworks/Ruby.framework/Versions/Current
 ` 目录下。
-`**加粗**`、`*斜体*`、`~~删除线~~`
+**加粗**、*斜体*、~~删除线~~
 在命令行下可以直接通过以下命令，确认系统 Ruby 的版本信息：
 
 ``` bash
